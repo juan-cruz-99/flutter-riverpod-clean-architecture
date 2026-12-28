@@ -20,6 +20,7 @@ Presentation (Riverpod + UI)  --->  Domain (Entities, UseCases, Contracts)  <---
 lib/
   core/
     config/         # Environment config via --dart-define
+    di/             # Composition root Riverpod DI providers
     errors/         # Sealed domain Failure classes
     network/        # Dio client, Riverpod provider, error mapper
     router/         # GoRouter Riverpod provider & routes

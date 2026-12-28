@@ -1,40 +1,9 @@
 import 'package:riverpod_annotation/riverpod_annotation.dart';
 
-import '../../../../core/network/dio_provider.dart';
+import '../../../../core/di/tasks_di_providers.dart';
 import '../../domain/entities/task_entity.dart';
-import '../../domain/repositories/task_repository.dart';
-import '../../domain/usecases/create_task_usecase.dart';
-import '../../domain/usecases/get_tasks_usecase.dart';
-import '../../domain/usecases/toggle_task_usecase.dart';
-import '../../infrastructure/datasources/task_remote_datasource.dart';
-import '../../infrastructure/repositories/task_repository_impl.dart';
 
 part 'tasks_providers.g.dart';
-
-@riverpod
-TaskRemoteDataSource taskRemoteDataSource(Ref ref) {
-  return TaskRemoteDataSourceImpl(ref.watch(dioProvider));
-}
-
-@riverpod
-TaskRepository taskRepository(Ref ref) {
-  return TaskRepositoryImpl(ref.watch(taskRemoteDataSourceProvider));
-}
-
-@riverpod
-GetTasksUseCase getTasksUseCase(Ref ref) {
-  return GetTasksUseCase(ref.watch(taskRepositoryProvider));
-}
-
-@riverpod
-CreateTaskUseCase createTaskUseCase(Ref ref) {
-  return CreateTaskUseCase(ref.watch(taskRepositoryProvider));
-}
-
-@riverpod
-ToggleTaskUseCase toggleTaskUseCase(Ref ref) {
-  return ToggleTaskUseCase(ref.watch(taskRepositoryProvider));
-}
 
 /// Manages the async list of tasks via domain use cases.
 @riverpod

@@ -2,10 +2,10 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:flutter_riverpod_clean_architecture/core/di/tasks_di_providers.dart';
 import 'package:flutter_riverpod_clean_architecture/core/errors/failures.dart';
 import 'package:flutter_riverpod_clean_architecture/features/tasks/domain/entities/task_entity.dart';
 import 'package:flutter_riverpod_clean_architecture/features/tasks/domain/usecases/get_tasks_usecase.dart';
-import 'package:flutter_riverpod_clean_architecture/features/tasks/presentation/providers/tasks_providers.dart';
 import 'package:flutter_riverpod_clean_architecture/features/tasks/presentation/screens/tasks_screen.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
