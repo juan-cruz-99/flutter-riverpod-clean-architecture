@@ -1,5 +1,7 @@
 # Flutter Riverpod Clean Architecture Template
 
+[![CI](https://github.com/juan-cruz-99/flutter-riverpod-clean-architecture/actions/workflows/ci.yml/badge.svg)](https://github.com/juan-cruz-99/flutter-riverpod-clean-architecture/actions/workflows/ci.yml)
+
 A production-ready Flutter starter template structured with **Clean Architecture**, **Riverpod 3**, and **Freezed**, designed to be used as a GitHub Template repository for scalable mobile apps.
 
 ## Architecture

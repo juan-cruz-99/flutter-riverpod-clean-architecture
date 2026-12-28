@@ -44,7 +44,7 @@ abstract class _$TasksNotifier extends $AsyncNotifier<List<TaskEntity>> {
   FutureOr<List<TaskEntity>> build();
   @$mustCallSuper
   @override
-  void runBuild() {
+  WhenComplete runBuild() {
     final ref =
         this.ref as $Ref<AsyncValue<List<TaskEntity>>, List<TaskEntity>>;
     final element =
@@ -55,6 +55,6 @@ abstract class _$TasksNotifier extends $AsyncNotifier<List<TaskEntity>> {
               Object?,
               Object?
             >;
-    element.handleCreate(ref, build);
+    return element.handleCreate(ref, build);
   }
 }
